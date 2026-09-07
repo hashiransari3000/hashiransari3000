@@ -2,11 +2,10 @@
 
 # Hi, I'm Hashir Ansari 👋
 
-### Computer Science Student
+### Computer Science Student · AI & Machine Learning Enthusiast · Python Developer
 
-I build tools that make the web safer and software that scales. Passionate about
-applying security principles to real-world systems — from password hygiene to
-cloud-native infrastructure.
+I'm passionate about building intelligent systems that learn from data and solve
+real-world problems — from predictive models to deep learning applications.
 
 </div>
 
@@ -14,21 +13,21 @@ cloud-native infrastructure.
 
 ## 🧑‍💻 About Me
 
-- 🎓 Computer Science student with a focus on **AI**
-- 🔐 Building security-focused web applications and learning secure-by-design principles
-- ☁️ Exploring cloud-native architecture — currently working with **AWS**
-- 🛠️ Strong foundation in **Python**, **Flask**, and backend engineering
-- 📚 Always learning: cryptography, threat modeling, and modern deployment pipelines
+- 🎓 Computer Science student with a growing focus on **Artificial Intelligence & Machine Learning**
+- 🤖 Exploring **deep learning**, **NLP**, and **data-driven problem-solving**
+- 🐍 Building with **Python**, **NumPy**, **Pandas**, and ML frameworks
+- 📊 Turning raw data into actionable insights
+- 📚 Always learning: neural networks, model optimization, and MLOps practices
 
 ---
 
 ## 🚀 Featured Projects
 
 ### 🔐 Password Security Suite
-**Python · Flask · InfoSec**
+**Python · Flask · Backend**
 
-A full-stack password strength analyzer, cryptographically secure password generator,
-and passphrase maker — combining rule-based checks with Shannon entropy estimation.
+A full-stack password strength analyzer and secure password generator —
+combining rule-based checks with information-entropy scoring.
 
 [![Repo](https://img.shields.io/badge/View_Repo-github.com/hashiransari3000/password-security-suite-blue?style=for-the-badge)](https://github.com/hashiransari3000/password-security-suite)
 ![Deployed](https://img.shields.io/badge/Live_on-Vercel-black?style=for-the-badge&logo=vercel)
@@ -36,7 +35,7 @@ and passphrase maker — combining rule-based checks with Shannon entropy estima
 ---
 
 ### 🏥 Al-Kausar Medical Center
-**JavaScript · AWS · Cloud-Native**
+**JavaScript · Cloud-Native**
 
 Cloud-native medical center website, deployed and managed on AWS infrastructure.
 
@@ -47,11 +46,12 @@ Cloud-native medical center website, deployed and managed on AWS infrastructure.
 ## 🛠️ Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
@@ -78,6 +78,6 @@ Cloud-native medical center website, deployed and managed on AWS infrastructure.
 
 <div align="center">
 
-*"Security is not a product, but a process." — Bruce Schneier*
+*"The goal of AI is to build machines that learn and think like humans." — Alan Turing*
 
 </div>
