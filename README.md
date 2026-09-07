@@ -2,7 +2,7 @@
 
 # Hi, I'm Hashir Ansari 👋
 
-### Computer Science Student · Cybersecurity Enthusiast · Python & Flask Developer
+### Computer Science Student
 
 I build tools that make the web safer and software that scales. Passionate about
 applying security principles to real-world systems — from password hygiene to
@@ -14,7 +14,7 @@ cloud-native infrastructure.
 
 ## 🧑‍💻 About Me
 
-- 🎓 Computer Science student with a focus on **Information Security**
+- 🎓 Computer Science student with a focus on **AI**
 - 🔐 Building security-focused web applications and learning secure-by-design principles
 - ☁️ Exploring cloud-native architecture — currently working with **AWS**
 - 🛠️ Strong foundation in **Python**, **Flask**, and backend engineering
