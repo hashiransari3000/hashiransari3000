@@ -10,8 +10,6 @@ Exploring applied machine learning, information retrieval, explainable decisions
 
 | Project | What to explore | Live preview |
 |---|---|---|
-| [Evidence Lens](https://github.com/hashiransari3000/evidence-lens) | Interactive retrieval evaluation: BM25, source coverage, and evidence abstention | [Open demo](https://hashiransari3000.github.io/evidence-lens/) |
-| [Stockroom Replay](https://github.com/hashiransari3000/stockroom-replay) | Synthetic demand forecasting, baseline comparison, and explainable procurement workflow | [Open demo](https://hashiransari3000.github.io/stockroom-replay/) |
 | [Al-Kausar clinic replay](https://github.com/hashiransari3000/al-kausar-medical-center/tree/portfolio-demo) | Fictional appointment, pharmacy and document workflows; static replacement for the historical AWS project | [Open demo](https://hashiransari3000.github.io/al-kausar-medical-center/) |
 | [Passphrase Lab](https://github.com/hashiransari3000/password-security-suite/tree/portfolio-demo) | Local-only fictional password patterns and Web Crypto randomness education | [Open demo](https://hashiransari3000.github.io/password-security-suite/) |
 
